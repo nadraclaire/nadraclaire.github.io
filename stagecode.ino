@@ -145,4 +145,3 @@ discardLine = true;
 } 
 } 
  
-is this considered a form of software verification?
